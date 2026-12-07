@@ -60,14 +60,14 @@ const About = () => {
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-4">
                 <img
-                 src={`https://utfs.io/a/${API_ID}/J3qszI0odXYGwGk1dCUqlUXJDVPSRW7Z4ayeucOfH0G6xLbK`}
+                  src={forex_stock.src}
                   alt="Forex stock"
                   width={400}
                   height={300}
                   className="object-cover w-full h-48 lg:h-64 rounded-lg"
                 />
                 <img
-                 src={`https://utfs.io/a/${API_ID}/J3qszI0odXYGPmXPSg3ek6RCSzXuVAbvyn48w71QsGhaf9Lp`}
+                  src={smiley_students_library.src}
                   alt="Students in library"
                   width={400}
                   height={300}
@@ -76,14 +76,14 @@ const About = () => {
               </div>
               <div className="space-y-4 mt-8">
                 <img
-                  src={`https://utfs.io/a/${API_ID}/J3qszI0odXYG6426PBI8TRQXUKL3Ex5Ny6buWkpOMtZJlcBI`}
+                  src={woman_working_travel.src}
                   alt="Woman working while traveling"
                   width={400}
                   height={300}
                   className="object-cover w-full h-48 lg:h-64 rounded-lg"
                 />
                 <img
-                  src={`https://utfs.io/a/${API_ID}/J3qszI0odXYGEUebLiWW8w6KUftDiSHblsQZhLPENdkrgB4C`}
+                  src={students_holding_map.src}
                   alt="Students holding a map"
                   width={400}
                   height={300}

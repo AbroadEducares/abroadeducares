@@ -354,7 +354,7 @@ export default function Home() {
           <div className="w-[50%] lg:block hidden">
           <div className="relative w-full h-[30rem]"> {/* Adjust height as needed */}
   <img
-     src={`https://utfs.io/a/${API_ID}/J3qszI0odXYGispF60wncK2JHgkCLjUlpVNmO0AtWq7Ze9fr`}
+     src={testimonial_img.src}
     alt="footerBg"
     className="object-cover h-full w-full"
     
